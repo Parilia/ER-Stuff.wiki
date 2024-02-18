@@ -1,6 +1,7 @@
-The server is running a few server side mods and My [Recipe Tweaks](https://github.com/Parilia/Recipe-Tweaks) datapack.
+The server is running a few server side mods and My https://github.com/Parilia/Recipe-Tweaks[Recipe Tweaks Datapack]
 
-The server side mods are listed [Here](https://modrinth.com/collection/q3mFFBI6)
+The server side mods are listed https://modrinth.com/collection/q3mFFBI6[Here]
+
 
 These mods allow the server to run more smoothly and optimised but also three of the mods add commands like home, warp and tpa.
 
@@ -51,7 +52,7 @@ Guilds are created by using the /guild create command.
 ```
    Teleports you to your last death location.
 
-*This command will only work once per death and will remove your death location meaning the recovery compass will no longer point to your death location*
+TIP: *This command will only work once per death and will remove your death location meaning the recovery compass will no longer point to your death location*
 
 
 
@@ -61,7 +62,7 @@ Guilds are created by using the /guild create command.
 ```
    Teleports you to the spawn location.
 
-*This command will try to find a safe location at spawn to teleport you to within 10 blocks of the spawn location. If it cannot find a safe   location it will stop trying to teleport you to spawn.*
+TIP: *This command will try to find a safe location at spawn to teleport you to within 10 blocks of the spawn location. If it cannot find a safe location it will stop trying to teleport you to spawn.*
 
 
 
