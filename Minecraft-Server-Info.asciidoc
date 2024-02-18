@@ -28,7 +28,7 @@ Guilds are a more permanent form of team. They are persistent across logins and 
 
 Guilds are created by using the /guild create command.
 
-## Commands
+## Useful Commands
 
 * Teleporting to a player
 ```
