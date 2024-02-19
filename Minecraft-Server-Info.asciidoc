@@ -1,3 +1,19 @@
+# Empire Rises Vanilla Server
+
+Welcome to official help page for the ER vanilla minecraft server. If you have somehow found this and are not a member of our community then feel free to drop on in at https://discord.gg/FEWYErTXNe
+
+If you have any questions then then please do ask them on discord, similarly if you need to report a player then do so on discord.
+
+We have chat reporting disabled on the minecraft server so if you need to report someone for in game chat badness then screenshot it and send it to a staff member.    
+
+IMPORTANT: Although it is not necessary and you can use plain vanilla I do highly recommend using the ER Companion modpack, it will make your game run much faster and will allow you to use the GUI's for the server side mods. If all you want is the GUI's then disable everything but Cadmus, Prometheus, Argonauts, Resourceful Lib and Fabric API.
+
+You can get the pack here
+https://github.com/Parilia/ER-Stuff/archive/refs/heads/minecraft.zip
+
+To install the pack unzip the folder then drag the .mrpack file into https://prismlauncher.org[Prism]
+
+
 The server is running a few server side mods and My https://github.com/Parilia/Recipe-Tweaks[Recipe Tweaks Datapack]
 
 The server side mods are listed https://modrinth.com/collection/q3mFFBI6[Here]
@@ -23,7 +39,7 @@ Parties are a form of team, designed for temporary outings and collaborations. T
 
 Parties are created by using the /party create command.
 
-You can invite with the /party invite command, change member permisions with the /party member list command and set settings with the /part settings command.
+You can invite with the /party invite command, change member permissions with the /party member list command and set settings with the /part settings command.
 
 ### Guilds
 Guilds are a more permanent form of team. They are persistent across logins and feature role management, setting headquarters, displaying messages of the day, and more. Guilds also integrate with Cadmus for chunk claiming as a team.
