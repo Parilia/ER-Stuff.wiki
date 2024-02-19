@@ -1,6 +1,6 @@
 # Empire Rises Vanilla Server
 
-Welcome to official help page for the ER vanilla minecraft server. If you have somehow found this and are not a member of our community then feel free to drop on in at https://discord.gg/FEWYErTXNe
+Welcome to official help page for the ER vanilla minecraft server. We are running 1.20.4 with experimental settings of 1.21 features and villager rebalance. If you have somehow found this and are not a member of our community then feel free to drop on in at https://discord.gg/FEWYErTXNe
 
 If you have any questions then then please do ask them on discord, similarly if you need to report a player then do so on discord.
 
