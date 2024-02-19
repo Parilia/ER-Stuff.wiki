@@ -39,7 +39,7 @@ Parties are a form of team, designed for temporary outings and collaborations. T
 
 Parties are created by using the /party create command.
 
-You can invite with the /party invite command, change member permissions with the /party member list command and set settings with the /part settings command.
+You can invite with the /party invite command, change member permissions with the /party member list command and set settings with the /party settings command.
 
 ### Guilds
 Guilds are a more permanent form of team. They are persistent across logins and feature role management, setting headquarters, displaying messages of the day, and more. Guilds also integrate with Cadmus for chunk claiming as a team.
