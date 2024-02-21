@@ -6,7 +6,7 @@ If you have any questions then then please do ask them on discord, similarly if 
 
 We have chat reporting disabled on the minecraft server so if you need to report someone for in game chat badness then screenshot it and send it to a staff member.    
 
-IMPORTANT: Although it is not necessary and you can use plain vanilla I do highly recommend using the ER Companion modpack, it will make your game run much faster and will allow you to use the GUI's for the server side mods. If all you want is the GUI's then disable everything but Cadmus, Prometheus, Argonauts, Resourceful Lib and Fabric API.
+TIP: Although it is not necessary and you can use plain vanilla I do highly recommend using the ER Companion modpack, it will make your game run much faster and will allow you to use the GUI's for the server side mods. If all you want is the GUI's then disable everything but Cadmus, Prometheus, Argonauts, Resourceful Lib and Fabric API.
 
 You can get the pack here
 https://github.com/Parilia/ER-Stuff/releases/download/v1.0/ER_Companion_Pack.zip
