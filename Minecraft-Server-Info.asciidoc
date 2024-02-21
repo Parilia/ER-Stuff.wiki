@@ -11,7 +11,7 @@ IMPORTANT: Although it is not necessary and you can use plain vanilla I do highl
 You can get the pack here
 https://github.com/Parilia/ER-Stuff/releases/download/v1.0/ER_Companion_Pack.zip
 
-To install the pack drag the zip file into https://prismlauncher.org[Prism]. Something of note is I have the render dist a bit high and you may want to lower it and indeed tweak the settings to your liking. 
+To install the pack drag the zip file into https://prismlauncher.org[Prism]. Something of note is I have the render dist a bit high so you may want to lower it and indeed tweak the settings to your liking. 
 
 
 The server is running a few server side mods and My https://github.com/Parilia/Recipe-Tweaks[Recipe Tweaks Datapack]
