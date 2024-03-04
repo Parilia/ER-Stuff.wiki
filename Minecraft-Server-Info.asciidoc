@@ -23,7 +23,7 @@ IMPORTANT:  *The server will restart every night at 04:00 GMT.*
 These mods allow the server to run more smoothly and optimised but also three of the mods add commands like home, warp and tpa.
 
 ## Claims
-The claim map is used to claim and unclaim chunks. It can be opened with a keybind: M by default, or with the /claimmap command.
+The claim map is used to claim and unclaim chunks. It can be opened with a keybind: C by default, or with the /claimmap command.
 
 * To claim a chunk, simply click anywhere on the map. If you are part of a team, the chunk will be claimed for the team. If you are not part of a team, the chunk will be claimed for you.
 * To unclaim a chunk, right-click on the claimed chunk.
