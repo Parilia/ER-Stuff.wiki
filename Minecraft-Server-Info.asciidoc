@@ -9,7 +9,7 @@ We have chat reporting disabled on the minecraft server so if you need to report
 TIP: Although it is not necessary and you can use plain vanilla I do highly recommend using the ER Companion modpack, it will make your game run much faster and will allow you to use the GUI's for the server side mods. If all you want is the GUI's then disable everything but Cadmus, Prometheus, Argonauts, Resourceful Lib and Fabric API.
 
 You can get the pack here
-https://github.com/Parilia/ER-Stuff/releases/download/v1.0/ER_Companion_Pack.zip
+https://github.com/Parilia/ER-Stuff/releases/download/v1.5/EmpireRisesCompanionPack.zip
 
 To install the pack drag the zip file into https://prismlauncher.org[Prism]. Something of note is I have the render dist a bit high so you may want to lower it and indeed tweak the settings to your liking. 
 
