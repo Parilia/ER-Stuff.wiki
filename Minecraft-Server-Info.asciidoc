@@ -13,7 +13,14 @@ https://github.com/Parilia/ER-Stuff/releases/download/v1.5/EmpireRisesCompanionP
 
 To install the pack drag the zip file into https://prismlauncher.org[Prism]. 
 
-To update from 1.20.4 to 1.20.6 Fist download the new pack then in prism select the 1.20.4 pack and click folder, from here enter the .minecraft folder then copy the following folders: " config, ESM, XaeroWaypoints, XaeroWorldMap"
+## To update from 1.20.4 to 1.20.6 
+
+Fist download the new pack then in prism select the 1.20.4 pack and click folder, from here enter the .minecraft folder then copy the following folders: 
+
+* config 
+* ESM 
+* XaeroWaypoins
+* XaeroWorldMap
 
 Next paste the folders in the new modpacks directory. This should have transferred all your configs and map data. 
 
