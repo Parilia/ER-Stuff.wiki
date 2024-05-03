@@ -17,7 +17,8 @@ To update from 1.20.4 to 1.20.6 Fist download the new pack then in prism select 
 
 Next paste the folders in the new modpacks directory. This should have transferred all your configs and map data. 
 
-The server is running a few server side mods and My https://github.com/Parilia/Recipe-Tweaks[Recipe Tweaks Datapack]
+The server is running a few server side mods and My https://github.com/Parilia/Recipe-Tweaks[Recipe Tweaks Datapack].
+Also included are some small datapacks also by me such as No Enderman Griefing and Bats-begone.
 
 The server side mods are listed https://modrinth.com/collection/iAzzhlih[Here]
 
@@ -62,10 +63,13 @@ Warp portals are a one way teleporter.
 ```
    Will set your home, you only get one.
 
+
+* Go Home
 ```
 /function Home
 ```
     Will teleport you to your home. Or you can use the "j" Key.
 
-TIP: You can set your own keybinds by using the "k" key 
+
+TIP: You can set your own key-binds by using the "k" key 
 
