@@ -24,6 +24,8 @@ Fist download the new pack then in prism select the 1.20.4 pack and click folder
 
 Next paste the folders in the new modpacks directory. This should have transferred all your configs and map data. 
 
+Once you get in set the key-binds by hitting "k" then change profile and hopefully you have a second profile for single player, if not then you will learn down below how to set them.
+
 The server is running a few server side mods and My https://github.com/Parilia/Recipe-Tweaks[Recipe Tweaks Datapack].
 Also included are some small datapacks also by me such as No Enderman Griefing and Bats-begone.
 
