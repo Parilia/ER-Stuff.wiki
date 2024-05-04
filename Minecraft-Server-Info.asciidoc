@@ -9,7 +9,7 @@ We have chat reporting disabled on the Minecraft server so if you need to report
 TIP: Although it is not necessary and you can use plain vanilla I do highly recommend using the ER Companion modpack, it will make your game run much faster.
 
 You can get the pack here
-https://github.com/Parilia/ER-Stuff/releases/download/v1.5/EmpireRisesCompanionPack.zip
+https://github.com/Parilia/ER-Stuff/releases/download/v2.0/1.20.zip
 
 To install the pack drag the zip file into https://prismlauncher.org[Prism]. 
 
